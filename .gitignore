@@ -1,0 +1,23 @@
+# Dataset
+data/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Synthetic experiments
+results/smoke/
+results/demo/
+
+# Python environment and cache
+__pycache__/
+.pytest_cache/
+*.pyc
+venv/
+.venv/
+.env
+
+# Jupyter and macOS
+.ipynb_checkpoints/
+.DS_Store
